@@ -1,6 +1,7 @@
 name: Update gist with new hitokoto
 
 on:
+  workflow_dispatch:
   push:
     branches: [ main ]
   schedule:
